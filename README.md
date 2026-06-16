@@ -1,0 +1,2 @@
+## Livery Downloader for Nuclear Option
+Automatically downloads missing liveries in multiplayer, but  does not subscribe so they should not show up in the list still, however they will stay downloaded until steam decides to clear out the livery cache
